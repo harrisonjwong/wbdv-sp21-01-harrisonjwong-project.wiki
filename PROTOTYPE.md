@@ -44,6 +44,8 @@ I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and 
 
 ![details page](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-details.png)
 
+Because reddit is a social media site, search results will change frequently based on what is currently considered "hot". As a result, searching something will not provide consistent results.
+
 ## Other screenshots:
 
 Home page: 
