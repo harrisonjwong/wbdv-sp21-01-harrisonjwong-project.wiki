@@ -2,7 +2,7 @@
 
 ## Describe the API
 
-Reddit is a social media and content aggregation site that allows users to comment and vote on content. Content on reddit is organized two ways. First, content is generally divided into _sub_reddits, which hosts groups of content by topic. Then, in each subreddit, users can submit a _thread_ pertaining that topic. A thread can link to another website (like a news article), contain an image, or just have text. 
+Reddit is a social media and content aggregation site that allows users to comment and vote on content. Content on reddit is organized two ways. First, content is generally divided into _sub_ reddits, which hosts groups of content by topic. Then, in each subreddit, users can submit a _thread_ pertaining that topic. A thread can link to another website (like a news article), contain an image, or just have text. 
 
 In my prototype, I am allowing a user to search across all of reddit (any subreddit) for any _thread_ based on what they enter in the search bar.
 
