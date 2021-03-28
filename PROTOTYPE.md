@@ -12,9 +12,11 @@ Users can enter any text and it will be sent to the reddit search engine, and pe
 
 ## Summary results
 
-The results shows a list of threads returned by the reddit search engine. Each thread has a title which is displayed in the search results table as a link to the details page for that thread.
+The results shows a list of threads returned by the reddit search engine. Each thread has a title which is displayed in the search results table as a link to the details page for that thread. Each result has a unique reddit ID that is not shown, but used in the details page URL.
 
 ## Details results
+
+The details page gets details of a reddit thread based on the reddit ID passed in the URL.
 
 The details page shows:
 
