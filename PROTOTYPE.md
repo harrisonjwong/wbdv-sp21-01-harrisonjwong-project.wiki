@@ -1,0 +1,33 @@
+# P2 - Project Prototype
+
+## Describe the API
+
+Reddit is a social media and content aggregation site that allows users to comment and vote on content. Content on reddit is organized two ways. First, content is generally divided into _sub_reddits, which hosts groups of content by topic. Then, in each subreddit, users can submit a _thread_ pertaining that topic. A thread can link to another website (like a news article), contain an image, or just have text. 
+
+In my prototype, I am allowing a user to search across all of reddit (any subreddit) for any _thread_ based on what they enter in the search bar.
+
+## The search criteria
+
+Users can enter any text and it will be sent to the reddit search engine, and persisted in the url.
+
+## Summary results
+
+The results shows a list of threads returned by the reddit search engine. Each thread has a title which is displayed in the search results table as a link to the details page for that thread.
+
+## Details results
+
+The details page shows:
+
+* The thread title
+* A thumbnail (optional)
+* The date and time the thread was posted
+* The subreddit it was posted to, and a link to that subreddit
+* A link to the content
+* The number of comments, and a link to the comments
+* The number of upvotes, and the percent of upvotes out of votes total
+* The number of awards (paid badges that can be given to a thread)
+
+Also, the depending on the type of thread, the details page may also show
+
+* A larger version of the thumbnail, if it is an image post
+* The text inside of a text post
