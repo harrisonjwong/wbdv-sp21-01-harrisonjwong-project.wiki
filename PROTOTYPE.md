@@ -39,3 +39,18 @@ Also, the depending on the type of thread, the details page may also show
 Screenshots:
 
 Home page: 
+
+![homepage](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-homepage.png)
+
+Search page (blank): 
+
+![search blank](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-blank.png)
+
+Search page (with results):
+
+![search results](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-results.png)
+
+Details page:
+
+![details page](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-details.png)
+
