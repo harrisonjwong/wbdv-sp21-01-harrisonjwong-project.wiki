@@ -34,9 +34,7 @@ Also, the depending on the type of thread, the details page may also show
 * A larger version of the thumbnail, if it is an image post
 * The text inside of a text post
 
------
-
-Example queries:
+## Example queries:
 
 Here, on the search page, I searched for donut. These are the titles of the reddit threads returned by the reddit search engine. 
 
@@ -46,10 +44,7 @@ I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and 
 
 ![details page](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-details.png)
 
-
------
-
-Other screenshots:
+## Other screenshots:
 
 Home page: 
 
