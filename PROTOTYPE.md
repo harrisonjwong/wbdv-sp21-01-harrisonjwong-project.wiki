@@ -40,7 +40,9 @@ Also, the depending on the type of thread, the details page may also show:
 
 ## Example queries:
 
-Here, on the search page, I searched for donut. These are the titles of the reddit threads returned by the reddit search engine. The API URL is `https://www.reddit.com/search/.json?q=donut`.
+### Example 1
+
+Here, on the search page, I searched for `donut`. These are the titles of the reddit threads returned by the reddit search engine. The API URL is `https://www.reddit.com/search/.json?q=donut`.
 
 ![search results](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-results.png)
 
@@ -50,12 +52,12 @@ I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and 
 
 Because reddit is a social media site, search results will change frequently based on what is currently considered "hot". As a result, searching something will not provide consistent results. The details page may also not be consistent, as the number of upvotes, comments, and awards changes based on user activity.
 
-## Other screenshots:
+### Example 2
 
-Home page: 
+On the search page, I searched `biden`. The API URL is `https://www.reddit.com/search/.json?q=biden`. Here are the results:
 
-![homepage](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-homepage.png)
+![search results 2](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-results-2.png)
 
-Search page (blank): 
+I clicked the `Biden Signals Waning Taste for Bipartisanship Amid GOP Blowback` search result. The API URL is `https://www.reddit.com/mec1ud/.json` where `mec1ud` is the reddit ID. 
 
-![search blank](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-blank.png)
+![details page 2](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-details-2.png)
