@@ -12,7 +12,7 @@ Users can enter any text and it will be sent to the reddit search engine, and pe
 
 ## Summary results
 
-The results shows a list of threads returned by the reddit search engine. Each thread has a title which is displayed in the search results table as a link to the details page for that thread. Each result has a unique reddit ID that is not shown, but used in the details page URL.
+The results shows a list of threads returned by the reddit search engine. Each thread has a title which is displayed in the search results table as a link to the details page for that thread. Each result has a unique reddit ID that is not shown, but used when going to the details page.
 
 ## Details results
 
@@ -33,3 +33,9 @@ Also, the depending on the type of thread, the details page may also show
 
 * A larger version of the thumbnail, if it is an image post
 * The text inside of a text post
+
+-----
+
+Screenshots:
+
+Home page: 
