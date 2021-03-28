@@ -2,9 +2,9 @@
 
 ## Describe the API
 
-Reddit is a social media and content aggregation site that allows users to comment and vote on content. Content on reddit is organized two ways. First, content is generally divided into _sub_ reddits, which hosts groups of content by topic. Then, in each subreddit, users can submit a _thread_ pertaining that topic. A thread can link to another website (like a news article), contain an image, or just have text. 
+Reddit is a social media and content aggregation site that allows users to comment and vote on content. Content on reddit is organized two ways: subreddits, and threads. First, content is generally divided into _subreddits_, where each hosts groups of content by topic. Then, in each _subreddit_, users can submit a _thread_ pertaining that topic. A _thread_ can link to another website (like a news article), contain an image, or just have text. 
 
-In my prototype, I am allowing a user to search across all of reddit (any subreddit) for any _thread_ based on what they enter in the search bar.
+In my prototype, I am allowing a user to search across all of reddit (any subreddit) for any thread based on what they enter in the search bar.
 
 ## The search criteria
 
@@ -21,26 +21,26 @@ The details page gets details of a reddit thread based on the reddit ID passed i
 The details page shows:
 
 * The thread title
-* A thumbnail (optional)
+* A thumbnail, if the thread has one
 * The date and time the thread was posted
 * The subreddit it was posted to, and a link to that subreddit
-* A link to the content
+* A link to the content (could be an image, a news article, or something else)
 * The number of comments, and a link to the comments
 * The number of upvotes, and the percent of upvotes out of votes total
-* The number of awards (paid badges that can be given to a thread)
+* The number of awards (paid [real money] awards that can be given to a thread by a user)
 
-Also, the depending on the type of thread, the details page may also show
+Also, the depending on the type of thread, the details page may also show:
 
 * A larger version of the thumbnail, if it is an image post
 * The text inside of a text post
 
 ## Example queries:
 
-Here, on the search page, I searched for donut. These are the titles of the reddit threads returned by the reddit search engine. 
+Here, on the search page, I searched for donut. These are the titles of the reddit threads returned by the reddit search engine. The API URL is `https://www.reddit.com/search/.json?q=donut`.
 
 ![search results](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-results.png)
 
-I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and statistics about the thread are displayed. Also, we can see the thumbnail at the top, and the larger image at the bottom (since it is an image post). 
+I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and statistics about the thread are displayed. Also, we can see the thumbnail at the top, and the larger image at the bottom (since it is an image post). The API url is `https://www.reddit.com/m222u0/.json`, where `m222u0` is the reddit ID mentioned above.
 
 ![details page](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-details.png)
 
