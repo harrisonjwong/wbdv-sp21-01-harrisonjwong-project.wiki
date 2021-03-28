@@ -1,5 +1,9 @@
 # P2 - Project Prototype
 
+## Heroku URL
+
+https://wbdv-harrisonjwong-project.herokuapp.com/
+
 ## Describe the API
 
 Reddit is a social media and content aggregation site that allows users to comment and vote on content. Content on reddit is organized two ways: subreddits, and threads. First, content is generally divided into _subreddits_, where each hosts groups of content by topic. Then, in each _subreddit_, users can submit a _thread_ pertaining that topic. A _thread_ can link to another website (like a news article), contain an image, or just have text. 
