@@ -42,7 +42,7 @@ Here, on the search page, I searched for donut. These are the titles of the redd
 
 ![search results](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-search-results.png)
 
-I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and statistics about the thread are displayed to the user. Also, we can see the thumbnail at the top, and the larger image at the bottom, since it is an image post. 
+I clicked on the `[Homemade] Glazed and Boston Cream Donuts` search result, and statistics about the thread are displayed. Also, we can see the thumbnail at the top, and the larger image at the bottom (since it is an image post). 
 
 ![details page](https://raw.githubusercontent.com/harrisonjwong/wbdv-sp21-01-harrisonjwong-project/main/wiki-images/prototype-details.png)
 
